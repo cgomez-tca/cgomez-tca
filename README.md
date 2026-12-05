@@ -1,1 +1,5 @@
-https://github.com/cgomez-tca/Hi/blob/main/image/EpicBanner.jpeg
+# Hi
+
+<p align="center">
+  <img src="image/EpicBanner.jpeg" alt="Epic Banner" width="100%">
+</p>
